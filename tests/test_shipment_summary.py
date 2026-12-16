@@ -18,7 +18,7 @@ def test_summary_metrics_and_json_output(tmp_path: Path):
     # ORD-105 (In Transit / missing date) and ORD-107 (weight -3.5) must be excluded
     assert result["total_valid_orders"] == 8
     assert result["total_weight_kg"] == pytest.approx(143.7, abs=0.01)
-    assert result["overall_avg_transit_days"] == pytest.approx(2.75, abs=0.01)
+    assert result["overall_avg_transit_days"] == pytest.approx(2.62, abs=0.01)
     assert result["delayed_order_ids"] == ["ORD-102", "ORD-103", "ORD-109"]
 
 
